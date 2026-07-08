@@ -103,3 +103,30 @@ opacity:1;
 }
 
 }
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    #heartGrid {
+        grid-template-columns: repeat(5, 50px);
+        gap: 10px;
+    }
+
+    .heart {
+        width: 45px;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    #card {
+        width: 90%;
+        padding: 20px;
+    }
+
+}
